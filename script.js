@@ -250,6 +250,48 @@ function initCvModal() {
   });
 }
 
+// ===== 3D POINT CLOUD VIDEO MODAL =====
+function initVideoModal() {
+  const modal = document.getElementById('video-modal');
+  const openBtn = document.getElementById('btn-open-video-modal');
+  const previewBtn = document.getElementById('btn-open-video-preview');
+  const closeBtn = document.getElementById('video-modal-close');
+  const overlay = document.getElementById('video-modal-overlay');
+  const video = document.getElementById('showcase-video');
+
+  if (!modal) return;
+
+  function openVideoModal() {
+    modal.classList.add('active');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    if (video) {
+      video.currentTime = 0;
+      video.play().catch(() => {});
+    }
+  }
+
+  function closeVideoModal() {
+    modal.classList.remove('active');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (video) {
+      video.pause();
+    }
+  }
+
+  openBtn?.addEventListener('click', openVideoModal);
+  previewBtn?.addEventListener('click', openVideoModal);
+  closeBtn?.addEventListener('click', closeVideoModal);
+  overlay?.addEventListener('click', closeVideoModal);
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.classList.contains('active')) {
+      closeVideoModal();
+    }
+  });
+}
+
 // ===== CLIPBOARD COPY & TOAST =====
 function showToast(message) {
   const toast = document.getElementById('toast');
@@ -298,6 +340,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initTyping();
   initProjectFilters();
   initCvModal();
+  initVideoModal();
   initCopyButtons();
   initTilt();
 });

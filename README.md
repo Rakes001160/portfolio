@@ -21,7 +21,7 @@ Specializes in catchment delineation (QGIS, ArcMap, basic HEC-HMS), stream order
 
 ---
 
-## 🛠️ Proprietary Custom GIS Tools & PyQGIS Plugins (10 In-House Tools)
+## 🛠️ Proprietary Custom GIS Tools & PyQGIS Plugins (11 In-House Tools)
 
 | # | Tool Name | Classification | Key Capabilities |
 |---|---|---|---|
@@ -35,6 +35,7 @@ Specializes in catchment delineation (QGIS, ArcMap, basic HEC-HMS), stream order
 | **08** | **Universal Location Search Bar for QGIS** | QGIS GUI Plugin | Omni-search panel for QGIS like Google Earth Pro: multi-provider geocoding, any coordinate format, and layer search. |
 | **09** | **Direct Coordinate Geometry Injector** | Vector Geometry | Directly injects and manages Lat/Long coordinates into Point, Line, and Polygon vector layers. |
 | **10** | **Auto Cross-Section & Excel Profile Engine** | Profile & Excel Engine | Extracts DEM elevation profiles along cut lines, generating formatted Excel sheets with profile charts. |
+| **11** | **GeoStereo 3D Suite** | QGIS 3D Photogrammetry | PyQGIS stereo photogrammetry suite generating `.copc.laz` point clouds, hydro-flattened DSMs, Brovey RGB orthophotos, DTMs/contours via adaptive SGBM, 35+ sensor profiles, RTK/GCP calibration, and PDF/Excel QA reports ([Watch 3D Output](https://rakes001160.github.io/portfolio/#tools)). |
 
 ---
 

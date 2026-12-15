@@ -728,13 +728,27 @@
         </div>
 
         <!-- Tool 11: GeoStereo 3D Suite -->
-        <div class="tool-item">
-          <div class="tool-icon"><i class="fas fa-cubes"></i></div>
-          <div class="tool-details">
-            <h4><span class="tool-num">11.</span> GeoStereo 3D Suite</h4>
-            <p>All-in-one PyQGIS stereo photogrammetry suite converting raw satellite/aerial stereo pairs into ASPRS-classified RGB point clouds (.copc.laz), hydro-flattened DSMs, Brovey pansharpened RGB orthophotos, and bare-earth DTMs with Slope, Hillshade, and 1 m Contours. Driven by a multi-threaded coarse-to-fine adaptive SGBM engine with terrain-prior pre-warping, relief-displacement true-position correction, NDWI water flattening, 35+ auto-detected sensor profiles, leave-one-out validated RTK/GCP calibration, surface quality masks, and automated PDF/Excel QA reporting.</p>
-            <div class="tool-badge">QGIS 3D Photogrammetry</div>
+        <div class="tool-item tool-item-featured">
+          <div class="tool-featured-main">
+            <div class="tool-icon"><i class="fas fa-cubes"></i></div>
+            <div class="tool-details">
+              <h4><span class="tool-num">11.</span> GeoStereo 3D Suite</h4>
+              <p>All-in-one PyQGIS stereo photogrammetry suite converting raw satellite/aerial stereo pairs into ASPRS-classified RGB point clouds (.copc.laz), hydro-flattened DSMs, Brovey pansharpened RGB orthophotos, and bare-earth DTMs with Slope, Hillshade, and 1 m Contours. Driven by a multi-threaded coarse-to-fine adaptive SGBM engine with terrain-prior pre-warping, relief-displacement true-position correction, NDWI water flattening, 35+ auto-detected sensor profiles, leave-one-out validated RTK/GCP calibration, surface quality masks, and automated PDF/Excel QA reporting.</p>
+              <div class="tool-footer-actions">
+                <span class="tool-badge">QGIS 3D Photogrammetry</span>
+                <button type="button" class="btn-tool-video" id="btn-open-video-modal">
+                  <i class="fas fa-play-circle"></i> Watch 3D Output Video
+                </button>
+              </div>
+            </div>
           </div>
+          <button type="button" class="tool-video-preview" id="btn-open-video-preview" aria-label="Play GeoStereo 3D Point Cloud Showcase Video">
+            <img src="3D_PointCloud_Showcase_poster.jpg" alt="GeoStereo 3D Suite — True-Color Classified Point Cloud Output" loading="lazy">
+            <div class="tool-video-overlay">
+              <span class="video-play-btn"><i class="fas fa-play"></i></span>
+              <span class="video-preview-caption">3D Point Cloud Output • 263.2M Pts (0:26)</span>
+            </div>
+          </button>
         </div>
       </div>
     </div>
@@ -987,6 +1001,32 @@
       </div>
       <div class="cv-modal-body">
         <iframe src="cv.html" title="CV Preview Frame" id="cv-iframe"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MODAL: 3D POINT CLOUD VIDEO SHOWCASE ===== -->
+  <div class="cv-modal" id="video-modal" aria-hidden="true">
+    <div class="cv-modal-overlay" id="video-modal-overlay"></div>
+    <div class="cv-modal-dialog video-modal-dialog">
+      <div class="cv-modal-header">
+        <div class="modal-title">
+          <i class="fas fa-cubes"></i> GeoStereo 3D Suite — Classified Point Cloud Output (.copc.laz)
+        </div>
+        <div class="modal-actions">
+          <a href="3D_PointCloud_Showcase_web.mp4" download="GeoStereo_3D_PointCloud_Showcase.mp4" class="btn-modal-action primary">
+            <i class="fas fa-download"></i> Download Video
+          </a>
+          <button type="button" class="modal-close-btn" id="video-modal-close" aria-label="Close video modal">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+      </div>
+      <div class="video-modal-body">
+        <video id="showcase-video" controls playsinline preload="metadata" poster="3D_PointCloud_Showcase_poster.jpg">
+          <source src="3D_PointCloud_Showcase_web.mp4" type="video/mp4">
+          Your browser does not support HTML5 video playback.
+        </video>
       </div>
     </div>
   </div>

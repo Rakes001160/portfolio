@@ -1161,6 +1161,25 @@ section {
   display: flex;
   gap: 16px;
   align-items: flex-start;
+  min-width: 0;
+}
+.tool-combo-label {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: var(--accent-1);
+  margin-bottom: 5px;
+}
+.tool-plus {
+  color: var(--accent-2);
+  margin: 0 5px;
+  font-weight: 700;
+}
+.tool-workflow-highlight {
+  color: var(--accent-1);
+  font-weight: 600;
 }
 .tool-footer-actions {
   display: flex;

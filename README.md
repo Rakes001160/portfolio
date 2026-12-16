@@ -25,8 +25,8 @@ Specializes in catchment delineation (QGIS, ArcMap, basic HEC-HMS), stream order
 
 | # | Tool Name | Classification | Key Capabilities |
 |---|---|---|---|
-| **01** | **Raster Post-Development Grading Engine** | Terrain Grading | Generates proposed elevation raster surfaces for plots, walls, and roads directly from layout vectors. |
-| **02** | **Trapezoidal Channel DEM Designer** | PyQGIS DEM Tool | 3D canal bed modification directly in DEMs using HEC-RAS "Dig Only" (min elevation) logic & cKDTree. |
+| **01** | **Raster Post-Development Grading Engine** | Terrain Grading | Generates proposed elevation raster surfaces for plots, walls, and roads directly from layout vectors ([Watch Combined 3D Output](https://rakes001160.github.io/portfolio/#tools)). |
+| **02** | **Trapezoidal Channel DEM Designer** | PyQGIS DEM Tool | 3D canal bed modification directly in DEMs using HEC-RAS "Dig Only" (min elevation) logic & cKDTree ([Watch Combined 3D Output](https://rakes001160.github.io/portfolio/#tools)). |
 | **03** | **DEM & Elevation Mosaic Engine** | Elevation Processing | Seamlessly merges and mosaics adjacent/overlapping DEM tiles in QGIS with edge smoothing. |
 | **04** | **Universal Raster Boundary Extractor** | Raster Footprint | Traces and extracts exact non-null vector boundary outlines from drone orthophotos, DEMs, and imagery. |
 | **05** | **LULC Raster-to-Vector Classifier & Styler** | LULC Conversion | Converts classified LULC rasters to clean vector layers with feature codes and auto-loaded QGIS styling. |

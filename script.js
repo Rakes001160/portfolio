@@ -250,18 +250,43 @@ function initCvModal() {
   });
 }
 
-// ===== 3D POINT CLOUD VIDEO MODAL =====
+// ===== 3D OUTPUT VIDEO MODAL =====
 function initVideoModal() {
   const modal = document.getElementById('video-modal');
-  const openBtn = document.getElementById('btn-open-video-modal');
-  const previewBtn = document.getElementById('btn-open-video-preview');
+  const triggers = document.querySelectorAll('[data-video-src]');
   const closeBtn = document.getElementById('video-modal-close');
   const overlay = document.getElementById('video-modal-overlay');
   const video = document.getElementById('showcase-video');
+  const titleEl = document.getElementById('video-modal-title');
+  const downloadEl = document.getElementById('video-modal-download');
 
   if (!modal) return;
 
-  function openVideoModal() {
+  function openVideoModal(trigger) {
+    const src = trigger?.dataset.videoSrc;
+    const poster = trigger?.dataset.videoPoster;
+    const title = trigger?.dataset.videoTitle;
+    const downloadName = trigger?.dataset.videoDownload;
+
+    if (titleEl && title) {
+      titleEl.textContent = title;
+    }
+    if (downloadEl && src) {
+      downloadEl.setAttribute('href', src);
+      if (downloadName) {
+        downloadEl.setAttribute('download', downloadName);
+      }
+    }
+    if (video && src) {
+      if (poster) {
+        video.setAttribute('poster', poster);
+      }
+      if (video.getAttribute('src') !== src) {
+        video.setAttribute('src', src);
+        video.load();
+      }
+    }
+
     modal.classList.add('active');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -280,8 +305,9 @@ function initVideoModal() {
     }
   }
 
-  openBtn?.addEventListener('click', openVideoModal);
-  previewBtn?.addEventListener('click', openVideoModal);
+  triggers.forEach((btn) => {
+    btn.addEventListener('click', () => openVideoModal(btn));
+  });
   closeBtn?.addEventListener('click', closeVideoModal);
   overlay?.addEventListener('click', closeVideoModal);
 
